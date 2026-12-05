@@ -114,6 +114,7 @@ This list is constantly being updated. Contributions are greatly appreciated.
 
 - [Global Building Morphology Indicators](https://github.com/ualsg/global-building-morphology-indicators): GBMI is an open project on systematising, computing, and storing individual and aggregated building form metrics, which may be useful for researchers and practitioners across multiple domains.
 - [NYC Pluto](https://www.nyc.gov/site/planning/data-maps/open-data/dwn-pluto-mappluto.page): Land use and geographic data at the tax lot level.
+- [NYC Unsafe Facade Buildings](https://firstlookfacade.com/data): Monthly CSV of New York City buildings whose newest Local Law 11 facade inspection report is UNSAFE, with BIN, BBL, floors, filing date and whether the building has a sidewalk shed permit (CC BY 4.0).
 - [OpenStreetMap](http://www.geofabrik.de/data/download.html): Crowdsourced data for buildings, roads, etc.
 - [CMP Facade](http://cmp.felk.cvut.cz/~tylecr1/facade/): Dataset focused on facade segmentation.
 - [Toxic Release Inventory Facilities](https://www.epa.gov/toxics-release-inventory-tri-program/tri-data-and-tools): The Toxics Release Inventory (TRI) Program tracks the industrial management of toxic chemicals that may cause harm to human health and the environment.
