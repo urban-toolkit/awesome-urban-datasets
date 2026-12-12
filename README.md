@@ -121,6 +121,7 @@ This list is constantly being updated. Contributions are greatly appreciated.
 - [Building Violations](https://data.cityofchicago.org/Buildings/Building-Violations/22u3-xenr/about_data): Violations issued by the Department of Buildings from 2006 to the present.
 - [Energy Usage 2010](https://data.cityofchicago.org/Environment-Sustainable-Development/Energy-Usage-2010/8yq3-m6wp/about_data): Displays several units of energy consumption for households, businesses, and industries in the City of Chicago during 2010.
 - [Chicago Energy Benchmarking - 2020 Data Reported in 2021](https://data.cityofchicago.org/Environment-Sustainable-Development/Chicago-Energy-Benchmarking-2020-Data-Reported-in-/ydbk-8hi6/about_data): The Chicago Building Energy Use Benchmarking Ordinance calls on existing municipal, commercial, and residential buildings larger than 50,000 square feet to track whole-building energy use, report to the City annually, and verify data accuracy every three years.
+- [Seattle New Commercial Spaces](https://github.com/Seattle-Cleanbook/seattle-new-commercial-spaces): Monthly counts of new commercial spaces in Seattle by neighborhood and facility type, from City of Seattle tenant build-out permits and business licenses, with building attributes from the King County Assessor. CC BY 4.0, archived on Zenodo.
 
 ## Others
 
