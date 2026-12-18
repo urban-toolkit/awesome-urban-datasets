@@ -121,6 +121,7 @@ This list is constantly being updated. Contributions are greatly appreciated.
 - [Building Violations](https://data.cityofchicago.org/Buildings/Building-Violations/22u3-xenr/about_data): Violations issued by the Department of Buildings from 2006 to the present.
 - [Energy Usage 2010](https://data.cityofchicago.org/Environment-Sustainable-Development/Energy-Usage-2010/8yq3-m6wp/about_data): Displays several units of energy consumption for households, businesses, and industries in the City of Chicago during 2010.
 - [Chicago Energy Benchmarking - 2020 Data Reported in 2021](https://data.cityofchicago.org/Environment-Sustainable-Development/Chicago-Energy-Benchmarking-2020-Data-Reported-in-/ydbk-8hi6/about_data): The Chicago Building Energy Use Benchmarking Ordinance calls on existing municipal, commercial, and residential buildings larger than 50,000 square feet to track whole-building energy use, report to the City annually, and verify data accuracy every three years.
+- [Tokyo Condo Explorer](https://github.com/japandigitalworks/tokyo-condo-explorer): Free 1,000-record sample of Tokyo's 23-ward used-condominium transaction prices (2025) from Japan's MLIT open data, with English documentation and analysis code.
 
 ## Others
 
