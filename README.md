@@ -47,6 +47,7 @@ This list is constantly being updated. Contributions are greatly appreciated.
 - [European Flood 2013 Dataset](https://github.com/cvjena/eu-flood-dataset): This repository contains metadata and annotations of a flood dataset used in the context of interactive content-based image retrieval.
 - [Flooding Complaints to 311](https://data.cityofchicago.org/Service-Requests/Flooding-Complaints-to-311/qrmr-m89j/about_data): 311 flooding complaints received by the City of Chicago.
 - [Smart Green Infrastructure Monitoring Sensors - Historical](https://data.cityofchicago.org/Environment-Sustainable-Development/Smart-Green-Infrastructure-Monitoring-Sensors-Hist/ggws-77ih/about_data): Results from a 2017-2018 project of city-installed sensors measuring water runoff from streets and sidewalks.
+- [Sunshine File Tampa Bay flood data](https://sunshinefile.com/data): NFIP flood-insurance claims by ZIP code and year, parcels per hurricane evacuation zone and FEMA flood zone, and the Pinellas County 2021 flood-map change by ZIP for Hillsborough and Pinellas County, Florida; free CC BY 4.0 CSVs rebuilt nightly from public records.
 
 ## Human-driven phenomena
 
