@@ -91,6 +91,7 @@ This list is constantly being updated. Contributions are greatly appreciated.
 ### Sanitation
 
 - [NY Monthly Tonnage Data](https://data.cityofnewyork.us/City-Government/DSNY-Monthly-Tonnage-Data/ebb7-mvp5/about_data): Monthly collection tonnages that the Department of Sanitation collects from NYC residences and institutions.
+- [TossMap](https://tossmap.com/data/): Verified US household drop-off data (source URL and last-checked date on every record). Free sample at https://tossmap.com/data/. Agents pay per call via x402 with no account: https://api.tossmap.com/llms.txt
 
 ### Service requests
 - [NYC 311 Service Requests](https://data.cityofnewyork.us/Social-Services/311-Service-Requests-from-2010-to-Present/erm2-nwe9/about_data): Requests to the city's complaint service from 2010 to the present.
